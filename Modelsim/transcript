@@ -1,0 +1,187 @@
+# Reading pref.tcl
+# OpenFile D:/Desktop/university/DLD_lab_4/lab4.mpf
+# Loading project lab4
+# Error opening D:/Desktop/DLD_lab_4/shiftreg.v
+# Path name 'D:/Desktop/DLD_lab_4/shiftreg.v' doesn't exist.
+# Compile of 2scomp.v was successful.
+# Compile of 2scompsign.v was successful.
+# Compile of counter.v was successful.
+# Compile of counter_4bit.v was successful.
+# Compile of DDS.v was successful.
+# Compile of dds_tb.v was successful.
+# Compile of freq_divide.v was successful.
+# Compile of Massage_processor.v was successful.
+# Compile of Massage_processor_controller.v was successful.
+# Compile of massage_processor_tb.v was successful.
+# Compile of modulator.v was successful.
+# Compile of modulator_tb.v was successful.
+# Compile of modulator_with_pwm.v was successful.
+# Compile of MUX.v was successful.
+# Compile of Phase_acc.v was successful.
+# Compile of PWM.v was successful.
+# Compile of pwm_tb.v was successful.
+# Compile of shiftreg.v was successful.
+# Compile of sinrom.v was successful.
+# 19 compiles, 0 failed with no errors.
+vsim -gui work.dds_tb
+# vsim -gui work.dds_tb 
+# Start time: 19:10:03 on Jan 31,2026
+# Loading work.dds_tb
+# Loading work.DDS
+# Loading work.phase_acc
+# Loading work.counter
+# Loading work.comp2s
+# Loading work.mux
+# Loading work.sin_rom
+# Loading work.comp2sign
+add wave -position insertpoint sim:/dds_tb/*
+run -all
+# ** Note: $stop    : D:/Desktop/university/DLD_lab_4/dds_tb.v(25)
+#    Time: 1009 ns  Iteration: 0  Instance: /dds_tb
+# Break in Module dds_tb at D:/Desktop/university/DLD_lab_4/dds_tb.v line 25
+run -all
+# Break key hit
+# Simulation stop requested.
+vsim -gui work.massage_pr_tb
+# End time: 19:19:06 on Jan 31,2026, Elapsed time: 0:09:03
+# Errors: 0, Warnings: 5
+# vsim -gui work.massage_pr_tb 
+# Start time: 19:19:06 on Jan 31,2026
+# Loading work.massage_pr_tb
+# Loading work.Massage_processor
+# Loading work.Counter4bit
+# Loading work.counter
+# Loading work.shiftreg
+# Loading work.Massage_processor_controller
+add wave -position insertpoint sim:/massage_pr_tb/*
+run -all
+# ** Note: $stop    : D:/Desktop/university/DLD_lab_4/massage_processor_tb.v(34)
+#    Time: 1000050 ps  Iteration: 0  Instance: /massage_pr_tb
+# Break in Module massage_pr_tb at D:/Desktop/university/DLD_lab_4/massage_processor_tb.v line 34
+vsim -gui work.modulator_tb
+# End time: 19:21:28 on Jan 31,2026, Elapsed time: 0:02:22
+# Errors: 0, Warnings: 1
+# vsim -gui work.modulator_tb 
+# Start time: 19:21:28 on Jan 31,2026
+# Loading work.modulator_tb
+# Loading work.modulator
+# Loading work.freqdivide
+# Loading work.Massage_processor
+# Loading work.Counter4bit
+# Loading work.counter
+# Loading work.shiftreg
+# Loading work.Massage_processor_controller
+# Loading work.mux
+# Loading work.DDS
+# Loading work.phase_acc
+# Loading work.comp2s
+# Loading work.sin_rom
+# Loading work.comp2sign
+add wave -position insertpoint sim:/modulator_tb/*
+run -all
+# ** Note: $stop    : D:/Desktop/university/DLD_lab_4/modulator_tb.v(55)
+#    Time: 1000050 ps  Iteration: 0  Instance: /modulator_tb
+# Break in Module modulator_tb at D:/Desktop/university/DLD_lab_4/modulator_tb.v line 55
+run -all
+# Break key hit
+# Break in Module freqdivide at D:/Desktop/university/DLD_lab_4/freq_divide.v line 23
+# Compile of 2scomp.v was successful.
+# Compile of 2scompsign.v was successful.
+# Compile of counter.v was successful.
+# Compile of counter_4bit.v was successful.
+# Compile of DDS.v was successful.
+# Compile of dds_tb.v was successful.
+# Compile of freq_divide.v was successful.
+# Compile of Massage_processor.v was successful.
+# Compile of Massage_processor_controller.v was successful.
+# Compile of massage_processor_tb.v was successful.
+# Compile of modulator.v was successful.
+# Compile of modulator_tb.v was successful.
+# Compile of modulator_with_pwm.v was successful.
+# Compile of MUX.v was successful.
+# Compile of Phase_acc.v was successful.
+# Compile of PWM.v was successful.
+# Compile of pwm_tb.v was successful.
+# Compile of shiftreg.v was successful.
+# Compile of sinrom.v was successful.
+# 19 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.modulator_tb
+# Loading work.modulator
+# Loading work.freqdivide
+# Loading work.Massage_processor
+# Loading work.Counter4bit
+# Loading work.counter
+# Loading work.shiftreg
+# Loading work.Massage_processor_controller
+# Loading work.mux
+# Loading work.DDS
+# Loading work.phase_acc
+# Loading work.comp2s
+# Loading work.sin_rom
+# Loading work.comp2sign
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Note: $stop    : D:/Desktop/university/DLD_lab_4/modulator_tb.v(55)
+#    Time: 1000050 ps  Iteration: 0  Instance: /modulator_tb
+# Break in Module modulator_tb at D:/Desktop/university/DLD_lab_4/modulator_tb.v line 55
+run -all
+# Break key hit
+# Break in Module modulator_tb at D:/Desktop/university/DLD_lab_4/modulator_tb.v line 10
+vsim -gui work.modulator_with_pwm
+# End time: 19:25:08 on Jan 31,2026, Elapsed time: 0:03:40
+# Errors: 0, Warnings: 1
+# vsim -gui work.modulator_with_pwm 
+# Start time: 19:25:08 on Jan 31,2026
+# Loading work.modulator_with_pwm
+# Loading work.modulator
+# Loading work.freqdivide
+# Loading work.Massage_processor
+# Loading work.Counter4bit
+# Loading work.counter
+# Loading work.shiftreg
+# Loading work.Massage_processor_controller
+# Loading work.mux
+# Loading work.DDS
+# Loading work.phase_acc
+# Loading work.comp2s
+# Loading work.sin_rom
+# Loading work.comp2sign
+# Loading work.PWM
+add wave -position insertpoint sim:/modulator_with_pwm/*
+run -all
+run -all
+run -all
+restart
+run -all
+vsim -gui work.pwm_tb
+# End time: 19:26:17 on Jan 31,2026, Elapsed time: 0:01:09
+# Errors: 0, Warnings: 1
+# vsim -gui work.pwm_tb 
+# Start time: 19:26:17 on Jan 31,2026
+# Loading work.pwm_tb
+# Loading work.modulator_with_pwm
+# Loading work.modulator
+# Loading work.freqdivide
+# Loading work.Massage_processor
+# Loading work.Counter4bit
+# Loading work.counter
+# Loading work.shiftreg
+# Loading work.Massage_processor_controller
+# Loading work.mux
+# Loading work.DDS
+# Loading work.phase_acc
+# Loading work.comp2s
+# Loading work.sin_rom
+# Loading work.comp2sign
+# Loading work.PWM
+add wave -position insertpoint sim:/pwm_tb/*
+run -all
+# ** Note: $stop    : D:/Desktop/university/DLD_lab_4/pwm_tb.v(55)
+#    Time: 1000050 ps  Iteration: 0  Instance: /pwm_tb
+# Break in Module pwm_tb at D:/Desktop/university/DLD_lab_4/pwm_tb.v line 55
+# End time: 19:27:20 on Jan 31,2026, Elapsed time: 0:01:03
+# Errors: 0, Warnings: 1
