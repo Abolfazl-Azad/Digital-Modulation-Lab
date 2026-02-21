@@ -131,10 +131,6 @@ Implementation note: in the current `Codes/modulator.v`, both divider `SW` input
 - Waveforms and implementation discussion: `Report/Report4.pdf`
 - Previous ModelSim session log: `Modelsim/transcript`
 
-## Authors
-
-- Abolfazl Azad
-- Mohammad Taha Banddar
 
 ## Acknowledgment
 
